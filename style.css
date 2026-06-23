@@ -1,0 +1,156 @@
+body{
+margin:0;
+font-family:'Inter', sans-serif;
+background:#f6f7fb;
+color:#111;
+}
+.content{
+
+margin-left:260px;
+
+padding:25px;
+
+width:100%;
+
+}
+/* TOP BAR */
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:linear-gradient(135deg,#1e3a8a,#2563eb);
+color:white;
+border-bottom-left-radius:20px;
+border-bottom-right-radius:20px;
+}
+
+.avatar{
+width:40px;
+height:40px;
+border-radius:50%;
+background:white;
+}
+.grid a{
+color:#111;
+width:40px;
+height:40px;
+border-radius:50%;
+background:white;
+}
+/* HERO */
+.hero-card{
+margin:20px;
+padding:20px;
+background:white;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hero-card h1{
+margin:0;
+font-size:24px;
+}
+
+.btn-primary{
+display:inline-block;
+margin-top:15px;
+padding:12px 20px;
+background:#2563eb;
+color:white;
+border-radius:12px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:20px;
+}
+
+.card{
+background:rgb(255, 255, 255);
+padding:20px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.05);
+font-weight:600;
+color: #111;
+}
+
+.card a{
+
+text-decoration:none;
+
+}
+
+.card span{
+font-size:25px;
+display:block;
+margin-bottom:10px;
+}
+
+/* SECTION */
+.section{
+padding:20px;
+}
+
+.announcement{
+background:white;
+padding:15px;
+border-radius:15px;
+margin-top:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* BOTTOM NAV (STYLE APP MOBILE) */
+.bottom-nav{
+position:fixed;
+bottom:0;
+left:0;
+right:0;
+background:rgb(255, 255, 255);
+display:flex;
+justify-content:space-around;
+padding:12px 0;
+box-shadow:0 -5px 20px rgba(0,0,0,0.1);
+border-top-left-radius:20px;
+border-top-right-radius:20px;
+}
+
+.bottom-nav a{
+text-decoration:none;
+font-size:22px;
+color:#555;
+}
+
+.bottom-nav a.active{
+color:#2563eb;
+}
+.input{
+width:100%;
+padding:12px;
+margin-top:10px;
+border-radius:12px;
+border:1px solid #ddd;
+outline:none;
+font-size:14px;
+}
+
+.full{
+width:100%;
+margin-top:15px;
+border:none;
+}
+
+.annonce{
+       
+        margin: 35px;
+        padding: 20px;
+        border-radius:20px;
+        object-fit:cover;
+        box-shadow:0 4px 15px rgba(0,0,0,0.15);
+    }
